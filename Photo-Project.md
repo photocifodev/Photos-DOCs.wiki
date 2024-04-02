@@ -11,6 +11,7 @@ La aplicación ofrece una manera conveniente de recopilar, organizar y visualiza
 
 ## **Documentación**
 Se hará en esta wiki de github.
+
 **Documentación:** Larissa
 
 ## **Gestión**
