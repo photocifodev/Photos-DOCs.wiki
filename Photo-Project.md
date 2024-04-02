@@ -32,7 +32,7 @@ Mini reuniones de seguimiento de 15 min/día.
 
 **Usercase**
 
-**Userhistory **
+**Userhistory**
 
 **Arquitetura del proyecto**
 
