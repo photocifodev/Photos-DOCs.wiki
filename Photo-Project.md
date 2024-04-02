@@ -26,14 +26,14 @@ A cada dos semanas hacemos un spring de cada dos semanas (@Catherine, puedes pon
 Reunión semanal de seguimiento de 1h de duración, una vez por semana (viernes).
 Mini reuniones de seguimiento de 15 min/día.
 
-**UML**
+## **UML**
 
-**MockUP**
+## **MockUP**
 
-**Usercase**
+## **Usercase**
 
-**Userhistory**
+## **Userhistory**
 
-**Arquitetura del proyecto**
+## **Arquitetura del proyecto**
 
 
