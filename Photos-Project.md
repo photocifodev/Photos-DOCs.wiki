@@ -1,5 +1,5 @@
-## **Resumen del proyecto AppPhoto**
-La aplicación ofrece una manera conveniente de recopilar, organizar y visualizar imágenes a partir de enlaces y rutas proporcionados por el usuario, junto con sus respectivos metadatos, y más las características adicionales para facilitar la gestión de imágenes, como la agregación de hashtags, alojamiento y la fecha de subida. 
+## **Resumen del proyecto Photos**
+La aplicación ofrece una manera conveniente de **_recopilar, organizar y _**visualizar imágenes ``personales`` a partir de enlaces y rutas proporcionados por el usuario, junto con sus respectivos metadatos, y más las características adicionales para facilitar la gestión de imágenes, como la agregación de hashtags, **_alojamiento_** ``ubicación`` y la fecha de subida. 
 
 ## **Características principales de la APP**
 * **Galería de Fotos en Miniatura:** La APP presenta una pestaña que muestra una galería de fotos en miniatura de las imágenes recopiladas a través de los enlaces proporcionados por el usuario.
