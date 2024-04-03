@@ -10,14 +10,10 @@ La aplicación ofrece una manera conveniente de visualizar fotos/imágenes perso
 
 
 ## **Documentación**
-**Responsable:** Larissa
-
-Se hará en la wiki del proyecto **Photos-Dev**.
+Se documenta el proyecto en la wiki del proyecto **Photos-Dev**.
 
 
 ## **Planificación**
-**Responsable:** Catherine
-
 La planificación del proyecto se encuentra en la sección **Projects**:
 - un eschedule global para tareas genericas y sincronización / Photos Schedule: https://github.com/users/photocifodev/projects/1
 - un eschedule para el desarrollo del backend / Back Schedule: https://github.com/users/photocifodev/projects/6
