@@ -3,21 +3,22 @@ La aplicación ofrece una manera conveniente de visualizar fotos/imágenes perso
 
 
 ## **Características principales de la APP**
-* **Galería de Fotos:** La APP presenta una pestaña que muestra una galería de las fotos seleccionadas en miniatura.
-* **Serie de Fotos:** La APP presenta una pestaña que muestra las fotos seleccionadas una por una.
-* **Gestión de los datos asociados a las fotos:** La aplicación permite gestionar para cada foto, los datos asociados (metadatos recopilados y datos adicionales).
+* **Selección de fotos:** La APP permite seleccionar fotos por sus ubicaciones y por filtros aplicados a sus datos.
+* **Galería de fotos:** La APP presenta una pestaña que muestra una galería de las fotos seleccionadas en miniatura.
+* **Serie de fotos:** La APP presenta una pestaña que muestra las fotos seleccionadas una por una.
+* **Gestión de los datos asociados a las fotos:** La aplicación permite gestionar, para cada foto, los datos asociados (metadatos recopilados y datos adicionales).
 
 
 ## **Documentación**
 **Responsable:** Larissa
 
-Se hará en esta wiki del proyecto Photos-Dev.
+Se hará en la wiki del proyecto **Photos-Dev**.
 
 
 ## **Planificación**
 **Responsable:** Catherine
 
-La planificación del proyecto se encuentra en la sección **Projects** del repositorio **photocifodev**:
+La planificación del proyecto se encuentra en la sección **Projects**:
 - un eschedule global para tareas genericas y sincronización / Photos Schedule: https://github.com/users/photocifodev/projects/1
 - un eschedule para el desarrollo del backend / Back Schedule: https://github.com/users/photocifodev/projects/6
 - un eschedule para el desarrollo del frontend / Front Schedule: https://github.com/users/photocifodev/projects/5
@@ -30,9 +31,6 @@ Planificamos:
 
 ## **Github:** 
 Se ha creado la cuenta photocifodev en github , en la cual hay al menos 4 repositorios para el proyecto: uno para las versiones OK de integración, uno para la integración, uno para el desarrollo de la parte Frontend y otro para el desarrollo de la parte Backend.
-
-## **Metodologia**
-Utilizaremos la metología Scrum.
 
 
 ## **Metodologia**
