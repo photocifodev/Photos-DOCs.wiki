@@ -10,7 +10,7 @@ La aplicación ofrece una manera conveniente de visualizar fotos/imágenes perso
 
 
 ## **Documentación**
-Se documenta el proyecto en la wiki del proyecto **Photos-Dev**.
+Se documenta el proyecto en la wiki del repositorio **Photos-Dev**.
 
 
 ## **Planificación**
