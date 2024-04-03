@@ -17,7 +17,7 @@ Se hará en esta wiki del proyecto Photos-Dev.
 ## **Planificación**
 **Responsable:** Catherine
 
-La planificación del proyecto se encuentra en la sección **Projects** (@Catherine, puedes poner aquí el enlace para planificación):
+La planificación del proyecto se encuentra en la sección **Projects** del repositorio **photocifodev**:
 - un eschedule global para tareas genericas y sincronización / Photos Schedule: https://github.com/users/photocifodev/projects/1
 - un eschedule para el desarrollo del backend / Back Schedule: https://github.com/users/photocifodev/projects/6
 - un eschedule para el desarrollo del frontend / Front Schedule: https://github.com/users/photocifodev/projects/5
