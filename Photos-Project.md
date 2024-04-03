@@ -1,16 +1,16 @@
 ## **Resumen del proyecto Photos**
-La aplicación ofrece una manera conveniente de visualizar imágenes personales, a partir de enlaces y rutas proporcionados por el usuario, y de filtrarlas por sus respectivos metadatos, y/o datos adicionales como unos hashtags, la ubicación o la fecha de las foto. 
+La aplicación ofrece una manera conveniente de visualizar fotos/imágenes personales, a partir de enlaces y rutas proporcionados por el usuario, y de filtrarlas por sus respectivos metadatos, y/o datos adicionales como unos hashtags, la ubicación, un comentario o la fecha de las fotos. 
 
 
 ## **Características principales de la APP**
-* **Galería de Fotos en Miniatura:** La APP presenta una pestaña que muestra una galería de fotos en miniatura de las imágenes recopiladas a través de los enlaces proporcionados por el usuario.
-* **Visualización de datos:** La aplicación muestra los metadatos recopilados en una tabla, que incluye la fecha de captura, ubicación, formato y ubicación de almacenamiento de cada imagen.
-* **Agregación de Hashtags:** Los usuarios pueden agregar hashtags para categorizar las imágenes, lo que facilita la búsqueda y organización de las mismas. Los hashtags pueden ser de diferentes tipos, como "montaña", "playa", "verano", etc.
-* **Fecha de Subida:** La aplicación permite a los usuarios especificar la fecha de subida de las imágenes, lo que ayuda en la organización y seguimiento del contenido.
+* **Galería de Fotos:** La APP presenta una pestaña que muestra una galería de las fotos seleccionadas en miniatura.
+* **Serie de Fotos:** La APP presenta una pestaña que muestra las fotos seleccionadas una por una.
+* **Gestión de los datos asociados a las fotos:** La aplicación permite gestionar para cada foto, los datos asociados (metadatos recopilados y datos adicionales).
+
 
 
 ## **Documentación**
-Se hará en esta wiki de github.
+Se hará en esta wiki del proyecto Photos-Dev.
 
 **Documentación:** Larissa
 
