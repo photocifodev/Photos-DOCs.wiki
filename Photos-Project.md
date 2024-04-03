@@ -28,8 +28,7 @@ Planificamos:
 - 1 mini reunión diaria de seguimiento de 15 min.
 
 
-**Github:** Haremos una cuenta en github para subir el repositorio, se crearán dos ramas, una para desarrollo y otra para producción. Los commits se harán vía cuentas personales, en la rama de desarrollo. 
-
+## **Github:** Haremos una cuenta en github una cuenta photocifodev, en la cual hay al menos 4 repositorios: uno para las versiones OK de integración, uno para la integración, uno para el desarrollo de la parte Frontend y otro para el desarrollo de la parte Backend.
 
 ## **Metodologia**
 Utilizaremos la metología Scrum.
