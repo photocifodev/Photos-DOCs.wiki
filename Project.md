@@ -25,9 +25,9 @@ Use cases:
 
 1.3. - URL Not OK ---> advising to the user ; keep on the Home page
 
-1.4. - URL-asset OK ; ----> goto Galery with new photos added on the DB
+1.4. - URL-asset OK  ----> goto Galery with new photos added on the DB
 
-1.4. - URL-S3 OK ; ----> goto Galery with new photos added on the DB
+1.4. - URL-S3 OK ----> goto Galery with new photos added on the DB
 
 ***
 
