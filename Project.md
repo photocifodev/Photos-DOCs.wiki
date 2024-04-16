@@ -18,4 +18,4 @@ It-s required a user account in the app Moqups:
 https://moqups.com/
 
 
-## **Arquitectura del proyecto**
+## **Dominios**
