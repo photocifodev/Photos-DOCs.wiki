@@ -5,6 +5,7 @@ A schedule for backend development / Back Schedule: https://github.com/users/pho
 A schedule for frontend development / Front Schedule: https://github.com/users/photocifodev/projects/5
 
 **We have planned:**
+
 4 sprints of 2 weeks each.
 
 1 weekly follow-up meeting lasting 1 hour (Friday).
