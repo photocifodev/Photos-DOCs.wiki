@@ -1,2 +1,2 @@
 # Abstract
-The application offers a convenient way to view personal photos/images from links and paths provided by the user, and to filter them by their respective metadata and/or additional data such as hashtags, location, a comment, or the date of the photos.
+The application provides a convenient way to view personal photos/images using links and paths provided by the user. It allows filtering by their respective metadata, and/or additional data such as hashtags, location, comments, or the date of the photos.
