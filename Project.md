@@ -18,8 +18,8 @@ It-s required a user account in the app Moqups:
 https://moqups.com/
 
 
-## **Dominios**
+## **Domains**
 
-## Estructura de carpetas
+## Folder structure
 
-## Fluxograma
+## Fluxogram
