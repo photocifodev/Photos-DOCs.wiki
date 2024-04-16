@@ -38,13 +38,14 @@ Use cases:
 
 2.2. - Save Data
 
+***
 **3. The user should be able to filter photos by the photos data.**
 Use cases:
 
 3.1. - Select not any Hashtag ----> load all photos from DB
 3.2. - Select one Hashtag ----> load photos with this hashtag
 3.3. - Select more than one Hashtag ----> load photos that contain at least one of the hashtags
-
+***
 **4. The access to the app and to the photos should be controlled.**
 
 Use cases:
