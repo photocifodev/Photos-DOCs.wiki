@@ -27,6 +27,9 @@ Use cases:
 
 1.4. - URL-S3 OK ; ----> goto Galery with new photos added on the DB
 
+***
+
+
 **2.  The user should be able to manage data for each photo (hashtags, dates, localization, metadata).**
 
 Use cases:
