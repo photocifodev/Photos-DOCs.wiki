@@ -51,7 +51,7 @@ Use cases:
 **4. The access to the app and to the photos should be controlled.**
 
 Use cases:
-TBD
+To be defined
 
 
 ## **UML**
