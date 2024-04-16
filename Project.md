@@ -19,3 +19,7 @@ https://moqups.com/
 
 
 ## **Dominios**
+
+## Estructura de carpetas
+
+## Fluxograma
