@@ -6,5 +6,7 @@ A schedule for frontend development / Front Schedule: https://github.com/users/p
 
 **We have planned:**
 4 sprints of 2 weeks each.
+
 1 weekly follow-up meeting lasting 1 hour (Friday).
+
 1 daily mini follow-up meeting of 15 minutes.
