@@ -1,4 +1,4 @@
-The project planning is located in the Projects section:
+**The project planning is located in the Projects section:**
 
 A global schedule for generic tasks and synchronization / Photos Schedule: https://github.com/users/photocifodev/projects/1
 A schedule for backend development / Back Schedule: https://github.com/users/photocifodev/projects/6
