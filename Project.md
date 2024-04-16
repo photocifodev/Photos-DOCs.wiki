@@ -16,6 +16,7 @@ Estan definidos en el item **Use Cases** del schedule global / https://github.co
 **1. The user should be able to view their photos located on different media: local (assets, hard disk/pendrive) or cloud (S3, drive, Google).**
 
 Use cases:
+
 1.1. - View Photos saved in the DB ; Without URL ---> goto Galery with photos that are in the DB
 
 1.2. - URL empty ---> advising to the user ; keep on the Home page
@@ -29,12 +30,14 @@ Use cases:
 **2.  The user should be able to manage data for each photo (hashtags, dates, localization, metadata).**
 
 Use cases:
+
 2.1. - Edit data
 
 2.2. - Save Data
 
 **3. The user should be able to filter photos by the photos data.**
 Use cases:
+
 3.1. - Select not any Hashtag ----> load all photos from DB
 3.2. - Select one Hashtag ----> load photos with this hashtag
 3.3. - Select more than one Hashtag ----> load photos that contain at least one of the hashtags
