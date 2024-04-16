@@ -1,3 +1,6 @@
+## GitHub protocol 
+On GitHub, two repositories have been created: **"Developer"** and **"Production"**. Developer forks to Production.
+
 ## **User Stories**
 Estan definidas en el item **User Stories** del eschedule global / https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554162
 
