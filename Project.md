@@ -13,7 +13,7 @@
 ## **[Uses cases]( https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554230)**
 Estan definidos en el item **Use Cases** del schedule global / https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554230
 
-******1. The user should be able to view their photos located on different media: local (assets, hard disk/pendrive) or cloud (S3, drive, Google).\******
+**1. The user should be able to view their photos located on different media: local (assets, hard disk/pendrive) or cloud (S3, drive, Google).\**
 
 Use cases:
 1.1. - View Photos saved in the DB ; Without URL ---> goto Galery with photos that are in the DB
