@@ -17,19 +17,23 @@ Estan definidos en el item **Use Cases** del schedule global / https://github.co
 
 Use cases:
 1.1. - View Photos saved in the DB ; Without URL ---> goto Galery with photos that are in the DB
+
 1.2. - URL empty ---> advising to the user ; keep on the Home page
+
 1.3. - URL Not OK ---> advising to the user ; keep on the Home page
+
 1.4. - URL-asset OK ; ----> goto Galery with new photos added on the DB
+
 1.4. - URL-S3 OK ; ----> goto Galery with new photos added on the DB
 
 **2.  The user should be able to manage data for each photo (hashtags, dates, localization, metadata).**
 
 Use cases:
 2.1. - Edit data
+
 2.2. - Save Data
 
 **3. The user should be able to filter photos by the photos data.**
-
 Use cases:
 3.1. - Select not any Hashtag ----> load all photos from DB
 3.2. - Select one Hashtag ----> load photos with this hashtag
