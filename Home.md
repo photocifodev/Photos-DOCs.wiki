@@ -3,7 +3,7 @@ The application provides a convenient way to view personal photos/images using l
 
 # Main Features     
 
-_____Photo Selection: The APP allows selecting photos by their locations and by filters applied to their data._____
-_____Photo Gallery: The APP features a tab that displays a gallery of the selected photos in thumbnail view._____
-_____Photo Series: The APP features a tab that shows the selected photos one by one._____
-_____Management of Data Associated with Photos: The application allows managing, for each photo, the associated data (collected metadata and additional data)._____
+Photo Selection: The APP allows selecting photos by their locations and by filters applied to their data.______
+Photo Gallery: The APP features a tab that displays a gallery of the selected photos in thumbnail view.______
+Photo Series: The APP features a tab that shows the selected photos one by one.______
+Management of Data Associated with Photos: The application allows managing, for each photo, the associated data (collected metadata and additional data).
