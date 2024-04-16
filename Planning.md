@@ -1,4 +1,4 @@
-# **Located Projects:**
+# **Located Projects**
 
 A global schedule for generic tasks and synchronization / Photos Schedule: https://github.com/users/photocifodev/projects/1
 
