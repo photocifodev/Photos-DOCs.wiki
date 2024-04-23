@@ -58,14 +58,17 @@ To be defined
 
 ## Technology stack
 
-node -v
+* node -v
 v21.6.2
-npm -v
+* npm -v
 10.2.4
-iansa@iansa-VirtualBox:~$ code -v
+* code -v
 1.88.1 - x64
-Linux Mint 21.3"
-![pilatecnologica](https://github.com/photocifodev/Photos-DEV/assets/165818130/f2945625-bd35-40ba-9166-f7bd62f610d8)
+* Linux Mint 
+21.3"
+
+
+![pilatecnologica](https://github.com/photocifodev/Photos-DEV/assets/165818130/946c3885-ff00-47cc-b36a-7ec2a3bc24b0)
 
 
 
