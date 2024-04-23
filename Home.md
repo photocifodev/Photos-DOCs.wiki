@@ -11,5 +11,5 @@ The application provides a convenient way to view personal photos/images using l
 
 **Management of Data Associated with Photos:** The application allows managing, for each photo, the associated data (collected metadata and additional data).
 
-# Git Mannager
+# Git Protocol
  On GitHub, two repositories have been created: "Developer" and "Production". Developer forks to Production.
