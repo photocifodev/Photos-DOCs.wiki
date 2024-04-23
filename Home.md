@@ -13,3 +13,8 @@ The application provides a convenient way to view personal photos/images using l
 
 # Git Protocol
  On GitHub, two repositories have been created: "Developer" and "Production". Developer forks to Production.
+
+# Methodology 
+Scrum 
+We will use the Scrum methodology.
+[https://albertprofe.dev/scrum/scrum-what-concepts.html](https://albertprofe.dev/scrum/scrum-what-concepts.html)
