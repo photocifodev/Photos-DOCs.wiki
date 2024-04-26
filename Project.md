@@ -72,7 +72,7 @@ Use cases:
 **4. The access to the app and to the photos should be controlled.**
 
 Use cases:
-To be defined
+with hardcode user
 
 
 
