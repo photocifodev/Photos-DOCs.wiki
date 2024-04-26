@@ -68,6 +68,8 @@ v21.6.2
 1.88.1
 * Linux Mint 
 21.3"
+* nextjs 
+* mongoDB
 
 
 ![pilatecnologica](https://github.com/photocifodev/Photos-DEV/assets/165818130/946c3885-ff00-47cc-b36a-7ec2a3bc24b0)
