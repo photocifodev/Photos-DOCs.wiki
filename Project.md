@@ -58,14 +58,14 @@ To be defined
 
 ## Technology stack
 
-* nvm -v
+* nvm 
 0.39.7
-* node -v
+* node 
 v21.6.2
-* npm -v
+* npm 
 10.2.4
-* code -v
-1.88.1 - x64
+* code 
+1.88.1
 * Linux Mint 
 21.3"
 
