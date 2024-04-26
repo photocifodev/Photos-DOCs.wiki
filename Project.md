@@ -17,6 +17,11 @@ v21.6.2
 ![pilatecnologica](https://github.com/photocifodev/Photos-DEV/assets/165818130/946c3885-ff00-47cc-b36a-7ec2a3bc24b0)
 
 
+## **MockUP**
+
+https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554287
+
+
 ## User stories
 (https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554162)
 
@@ -75,14 +80,8 @@ Use cases:
 with hardcode user
 
 
-
 ## **Use cases UML**
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554273
-
-
-## **MockUP**
-
-https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554287
 
 
 ## **Project Structure/Domains**
