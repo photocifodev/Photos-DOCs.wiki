@@ -1,3 +1,22 @@
+## Technology stack
+
+* nvm 
+0.39.7
+* node 
+v21.6.2
+* npm 
+10.2.4
+* code 
+1.88.1
+* Linux Mint 
+21.3"
+* nextjs 
+* mongoDB
+
+
+![pilatecnologica](https://github.com/photocifodev/Photos-DEV/assets/165818130/946c3885-ff00-47cc-b36a-7ec2a3bc24b0)
+
+
 ## User stories
 (https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554162)
 
@@ -54,25 +73,6 @@ Use cases:
 
 Use cases:
 To be defined
-
-## Technology stack
-
-* nvm 
-0.39.7
-* node 
-v21.6.2
-* npm 
-10.2.4
-* code 
-1.88.1
-* Linux Mint 
-21.3"
-* nextjs 
-* mongoDB
-
-
-![pilatecnologica](https://github.com/photocifodev/Photos-DEV/assets/165818130/946c3885-ff00-47cc-b36a-7ec2a3bc24b0)
-
 
 
 
