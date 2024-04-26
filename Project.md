@@ -30,7 +30,7 @@ v21.6.2
 
 
 
-## Uses cases and UML
+## Uses cases
 ( https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554230)
 
 **1. The user should be able to view their photos located on different media: local (assets, hard disk/pendrive) or cloud (S3, drive, Google).**
@@ -76,8 +76,8 @@ with hardcode user
 
 
 
-## **UML**
-
+## **Use cases UML**
+(https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554273)
 
 
 ## **MockUP**
