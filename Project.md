@@ -82,10 +82,7 @@ with hardcode user
 
 ## **MockUP**
 
-![mockup](https://github.com/photocifodev/Photos-Dev/assets/165818130/d7cf834c-cc37-4d01-9f36-e866df737a00)
-https://app.moqups.com/BCkSktuqnoPfuVh8ljxNFHXyQYIR5xrp/view/page/a7d2bb0fd
-It-s required a user account in the app Moqups:
-https://moqups.com/
+https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554287
 
 
 ## **Domains**
