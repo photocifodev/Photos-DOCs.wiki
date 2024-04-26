@@ -85,7 +85,7 @@ https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554273
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554287
 
 
-## **Domains**
+## **Project Structure/Domains**
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=60429860
 
 ## Folder structure
