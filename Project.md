@@ -11,7 +11,7 @@
 
 
 
-## **Uses cases
+## Uses cases
 ( https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554230)**
 Estan definidos en el item **Use Cases** del schedule global / https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554230
 
@@ -58,6 +58,8 @@ To be defined
 
 ## Technology stack
 
+* nvm -v
+0.39.7
 * node -v
 v21.6.2
 * npm -v
