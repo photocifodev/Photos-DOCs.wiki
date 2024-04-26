@@ -87,6 +87,10 @@ https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58554273
 ## **Project Structure/Domains**
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=60429860
 
+
+## Data Diagram
+https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58941092
+
 ## Folder structure
 
 ## Fluxogram
