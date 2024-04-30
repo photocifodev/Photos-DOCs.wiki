@@ -92,13 +92,14 @@ https://github.com/users/photocifodev/projects/1?pane=issue&itemId=60429860
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58941092
 
 ## Folder structure
+
 ![estructuracarpetasNext](https://github.com/photocifodev/Photos-DEV/assets/74788643/ef1a1868-ad68-4639-b4a1-743a1aa78e61)
 
     1. Components: Here we store our components or reusable interfaces.
     2. Utils: Connection with MongoDB.
     3. Models: Here we define what data is stored in the database.
 
-BackEnd Routes
+# BackEnd Routes
 ![routebackend](https://github.com/photocifodev/Photos-DEV/assets/74788643/64672a13-e7d4-409f-bd8d-c8a3045d48f1)
 
     1. En App>Api>Route.js We save the backend routes.
