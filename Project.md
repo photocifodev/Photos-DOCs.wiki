@@ -94,11 +94,9 @@ https://github.com/users/photocifodev/projects/1?pane=issue&itemId=58941092
 ## Folder structure
 ![estructuracarpetasNext](https://github.com/photocifodev/Photos-DEV/assets/74788643/ef1a1868-ad68-4639-b4a1-743a1aa78e61)
 
-1.**Components: **Componentes o interfaces reutilizables
-
-2.** Utils:** nos conecta con mongodb
-
-3.** Models:** definir qué datos se guarda en la base de datos.
+    1. Components: Here we store our components or reusable interfaces.
+    2. Utils: Connection with MongoDB.
+    3. Models: Here we define what data is stored in the database.
 
 ## Fluxogram
 
