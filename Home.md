@@ -7,7 +7,7 @@ The application provides a convenient way to view a gallery of personal photos/i
 
 **Photos Gallery:** The application features a page that displays a gallery of the selected photos in thumbnail format.
 
-**Management of hashtags Associated to the Photos:** The application allows editing, for each photo, the associated hashtags.
+**Management of hashtags Associated to the Photos:** The application allows editing and set, for each photo, the associated hashtags.
 
 # Git Protocol
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=59429372
