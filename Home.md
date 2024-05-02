@@ -17,6 +17,5 @@ https://github.com/users/photocifodev/projects/1?pane=issue&itemId=59429372
 On GitHub, two repositories have been created: "Developer" and "Production". Developer forks to Production.
 
 # Methodology 
-Scrum 
 We will use the Scrum methodology.
 [https://albertprofe.dev/scrum/scrum-what-concepts.html](https://albertprofe.dev/scrum/scrum-what-concepts.html)
