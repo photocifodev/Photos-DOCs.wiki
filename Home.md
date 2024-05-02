@@ -3,11 +3,11 @@ The application provides a convenient way to view a gallery of personal photos/i
 
 # Main Features     
 
-**Photo Location:** The application allows selecting photos by their locations.
+**Photos Location:** The application allows selecting photos by their locations.
 
-**Photo Gallery:** The application features a page that displays a gallery of the selected photos in thumbnail format.
+**Photos Gallery:** The application features a page that displays a gallery of the selected photos in thumbnail format.
 
-**Management of Data Associated with Photos:** The application allows managing, for each photo, the associated hashtags.
+**Management of hashtags Associated to the Photos:** The application allows managing, for each photo, the associated hashtags.
 
 # Git Protocol
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=59429372
