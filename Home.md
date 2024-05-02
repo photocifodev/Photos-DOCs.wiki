@@ -13,6 +13,7 @@ The application provides a convenient way to view personal photos/images using l
 
 # Git Protocol
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=59429372
+
 On GitHub, two repositories have been created: "Developer" and "Production". Developer forks to Production.
 
 # Methodology 
