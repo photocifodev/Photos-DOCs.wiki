@@ -12,7 +12,8 @@ The application provides a convenient way to view personal photos/images using l
 **Management of Data Associated with Photos:** The application allows managing, for each photo, the associated data (collected metadata and additional data).
 
 # Git Protocol
- On GitHub, two repositories have been created: "Developer" and "Production". Developer forks to Production.
+https://github.com/users/photocifodev/projects/1?pane=issue&itemId=59429372
+On GitHub, two repositories have been created: "Developer" and "Production". Developer forks to Production.
 
 # Methodology 
 Scrum 
