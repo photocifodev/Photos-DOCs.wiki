@@ -1,15 +1,13 @@
 # Abstract
-The application provides a convenient way to view personal photos/images using links and paths provided by the user. In a first version, it allows filtering photos by data such as hashtags.
+The application provides a convenient way to view a gallery of personal photos/images using links and paths provided by the user. In a first version, it allows filtering photos by data such as hashtags.
 
 # Main Features     
 
-**Photo Selection:** The APP allows selecting photos by their locations and by filters applied to their data.
+**Photo Location:** The application allows selecting photos by their locations.
 
-**Photo Gallery:** The APP features a tab that displays a gallery of the selected photos in thumbnail view.
+**Photo Gallery:** The application features a page that displays a gallery of the selected photos in thumbnail format.
 
-**Photo Series:** The APP features a tab that shows the selected photos one by one.
-
-**Management of Data Associated with Photos:** The application allows managing, for each photo, the associated data (collected metadata and additional data).
+**Management of Data Associated with Photos:** The application allows managing, for each photo, the associated hashtags.
 
 # Git Protocol
 https://github.com/users/photocifodev/projects/1?pane=issue&itemId=59429372
